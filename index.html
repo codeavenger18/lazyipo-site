@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="LazyIPO sends quiet IPO alerts when GMP and subscription filters match your preference."
+    >
+    <meta property="og:title" content="LazyIPO">
+    <meta
+      property="og:description"
+      content="Set your IPO filter once. Get emailed only when an IPO matches."
+    >
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#f7f4ed">
+    <title>LazyIPO</title>
+    <link rel="preconnect" href="https://tally.so">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="LazyIPO home">
+        <span class="brand-mark">L</span>
+        <span>LazyIPO</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#presets">Presets</a>
+        <a href="#sample">Sample alert</a>
+        <a href="#signup">Start</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Quiet IPO alerts</p>
+          <h1>IPO alerts for people who cannot be bothered to check GMP every day.</h1>
+          <p class="hero-text">
+            Pick a filter once. LazyIPO checks GMP and subscription signals, then emails
+            only when an IPO crosses your line.
+          </p>
+
+          <div class="signal-strip" aria-label="LazyIPO product promise">
+            <span>GMP filter</span>
+            <span>Subscription filter</span>
+            <span>Email only on match</span>
+          </div>
+        </div>
+
+        <aside class="signup-panel" id="signup" aria-label="LazyIPO signup">
+          <div class="panel-heading">
+            <p class="eyebrow">Start alerts</p>
+            <h2>Choose your lazy level.</h2>
+          </div>
+
+          <div class="preset-choice" aria-label="Preset examples">
+            <button class="preset-button is-active" type="button" data-preset="lazy">
+              <span>Lazy</span>
+              <small>20% GMP, 2x sub</small>
+            </button>
+            <button class="preset-button" type="button" data-preset="balanced">
+              <span>Balanced</span>
+              <small>30% GMP, 3x sub</small>
+            </button>
+            <button class="preset-button" type="button" data-preset="strict">
+              <span>Strict</span>
+              <small>45% GMP, 5x sub</small>
+            </button>
+          </div>
+
+          <div class="tally-shell">
+            <iframe
+              id="tally-frame"
+              title="LazyIPO signup form"
+              loading="lazy"
+              data-tally-embed
+            ></iframe>
+            <div class="form-fallback" id="form-fallback">
+              <label>
+                Email
+                <input type="email" value="you@example.com" readonly>
+              </label>
+              <label>
+                Preset
+                <input id="preset-preview" type="text" value="Lazy" readonly>
+              </label>
+              <button class="primary-button" type="button" id="fallback-button">
+                Connect signup form
+              </button>
+            </div>
+          </div>
+
+          <p class="microcopy">
+            No daily digest. No dashboard. Just matching IPO alerts and listing follow-ups.
+          </p>
+        </aside>
+      </section>
+
+      <section class="content-band" id="presets">
+        <div class="section-heading">
+          <p class="eyebrow">Presets</p>
+          <h2>Simple defaults for confused friends.</h2>
+        </div>
+        <div class="preset-grid">
+          <article>
+            <span class="metric">20% / 2x</span>
+            <h3>Lazy</h3>
+            <p>More signals, lower bar. Good for people who want to notice opportunities early.</p>
+          </article>
+          <article>
+            <span class="metric">30% / 3x</span>
+            <h3>Balanced</h3>
+            <p>The default recommendation. Fewer emails, still not too strict.</p>
+          </article>
+          <article>
+            <span class="metric">45% / 5x</span>
+            <h3>Strict</h3>
+            <p>Only stronger signals. Best for people who want a quieter inbox.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="sample-section" id="sample">
+        <div class="sample-copy">
+          <p class="eyebrow">Sample alert</p>
+          <h2>When something matches, this is all you get.</h2>
+          <p>
+            The product stays quiet until the numbers cross your selected filter.
+            When the IPO lists, LazyIPO sends one follow-up with the listing gain.
+          </p>
+        </div>
+
+        <article class="alert-preview" aria-label="Sample LazyIPO email alert">
+          <div class="mail-topbar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <p class="mail-label">IPO Alert</p>
+          <h3>NSDL IPO matched your Balanced filter</h3>
+          <dl>
+            <div>
+              <dt>GMP</dt>
+              <dd>32%</dd>
+            </div>
+            <div>
+              <dt>Subscription</dt>
+              <dd>4.6x</dd>
+            </div>
+            <div>
+              <dt>Filter</dt>
+              <dd>30% / 3x</dd>
+            </div>
+          </dl>
+          <p class="mail-note">Automated alert. Not financial advice.</p>
+        </article>
+      </section>
+
+      <section class="content-band compact">
+        <div class="principles">
+          <article>
+            <h3>Quiet by design</h3>
+            <p>No email unless an IPO matches your filter.</p>
+          </article>
+          <article>
+            <h3>Config, not login</h3>
+            <p>Email, preset, SME preference. Done.</p>
+          </article>
+          <article>
+            <h3>Built in public</h3>
+            <p>A small side project with a simple promise.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>LazyIPO</span>
+      <span>Alerts are informational and not financial advice.</span>
+    </footer>
+
+    <script src="./config.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
