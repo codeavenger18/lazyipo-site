@@ -86,11 +86,11 @@ input {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.72fr);
-  gap: clamp(28px, 5vw, 76px);
+  grid-template-columns: minmax(0, 0.95fr) minmax(420px, 0.78fr);
+  gap: clamp(28px, 5vw, 68px);
   align-items: center;
-  min-height: calc(100vh - 72px);
-  padding: clamp(40px, 7vw, 88px) clamp(20px, 5vw, 72px) 56px;
+  min-height: auto;
+  padding: clamp(52px, 7vw, 86px) clamp(20px, 5vw, 72px) 64px;
 }
 
 .hero-copy {
@@ -114,17 +114,17 @@ p {
 }
 
 h1 {
-  max-width: 820px;
+  max-width: 780px;
   margin-bottom: 24px;
-  font-size: clamp(3rem, 8vw, 6.9rem);
-  line-height: 0.95;
+  font-size: clamp(3rem, 5.8vw, 5.65rem);
+  line-height: 0.98;
   letter-spacing: 0;
 }
 
 h2 {
   margin-bottom: 16px;
-  font-size: clamp(2rem, 4vw, 4.6rem);
-  line-height: 1;
+  font-size: clamp(1.9rem, 3.2vw, 3.75rem);
+  line-height: 1.04;
   letter-spacing: 0;
 }
 
@@ -136,7 +136,7 @@ h3 {
 .hero-text {
   max-width: 600px;
   color: var(--muted);
-  font-size: clamp(1.05rem, 2vw, 1.28rem);
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
   line-height: 1.65;
 }
 
@@ -166,52 +166,13 @@ h3 {
 }
 
 .panel-heading h2 {
-  font-size: clamp(1.7rem, 3vw, 2.45rem);
-}
-
-.preset-choice {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  margin: 22px 0;
-}
-
-.preset-button {
-  min-height: 78px;
-  padding: 12px 10px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: #fbf7ef;
-  color: var(--ink);
-  cursor: pointer;
-  text-align: left;
-}
-
-.preset-button span,
-.preset-button small {
-  display: block;
-}
-
-.preset-button span {
-  margin-bottom: 6px;
-  font-weight: 760;
-}
-
-.preset-button small {
-  color: var(--muted);
-  font-size: 0.78rem;
-  line-height: 1.35;
-}
-
-.preset-button.is-active {
-  border-color: var(--accent);
-  background: #e8f4ef;
+  font-size: clamp(1.6rem, 2.4vw, 2.15rem);
 }
 
 .tally-shell {
   position: relative;
   overflow: hidden;
-  min-height: 332px;
+  min-height: 620px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: #fff;
@@ -220,7 +181,7 @@ h3 {
 #tally-frame {
   display: none;
   width: 100%;
-  min-height: 420px;
+  min-height: 680px;
   border: 0;
 }
 
@@ -271,7 +232,7 @@ h3 {
 
 .content-band,
 .sample-section {
-  padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 72px);
+  padding: clamp(52px, 7vw, 88px) clamp(20px, 5vw, 72px);
   border-top: 1px solid rgba(23, 23, 23, 0.08);
 }
 
@@ -354,7 +315,7 @@ h3 {
 
 .alert-preview h3 {
   max-width: 420px;
-  font-size: clamp(1.45rem, 3vw, 2.1rem);
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
   line-height: 1.08;
 }
 
@@ -428,10 +389,9 @@ h3 {
   }
 
   h1 {
-    font-size: clamp(2.7rem, 17vw, 4.3rem);
+    font-size: clamp(2.45rem, 14vw, 4rem);
   }
 
-  .preset-choice,
   .preset-grid,
   .principles,
   .alert-preview dl {

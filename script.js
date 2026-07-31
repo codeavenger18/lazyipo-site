@@ -3,24 +3,9 @@
   var frame = document.getElementById("tally-frame");
   var fallbackButton = document.getElementById("fallback-button");
   var presetPreview = document.getElementById("preset-preview");
-  var presetButtons = Array.prototype.slice.call(
-    document.querySelectorAll(".preset-button")
-  );
 
   var config = window.LAZYIPO_CONFIG || {};
   var tallyUrl = (config.tallyFormUrl || "").trim();
-
-  presetButtons.forEach(function (button) {
-    button.addEventListener("click", function () {
-      presetButtons.forEach(function (item) {
-        item.classList.remove("is-active");
-      });
-      button.classList.add("is-active");
-      if (presetPreview) {
-        presetPreview.value = button.dataset.preset || "Lazy";
-      }
-    });
-  });
 
   if (tallyUrl && tallyUrl.indexOf("REPLACE_ME") === -1) {
     var separator = tallyUrl.indexOf("?") === -1 ? "?" : "&";
