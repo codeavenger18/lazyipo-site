@@ -8,11 +8,14 @@
   var tallyUrl = (config.tallyFormUrl || "").trim();
 
   if (tallyUrl && tallyUrl.indexOf("REPLACE_ME") === -1) {
-    var separator = tallyUrl.indexOf("?") === -1 ? "?" : "&";
-    frame.src =
-      tallyUrl +
-      separator +
-      "transparentBackground=1&hideTitle=1&alignLeft=1&dynamicHeight=1";
+    var embedUrl = tallyUrl.replace("https://tally.so/r/", "https://tally.so/embed/");
+    var separator = embedUrl.indexOf("?") === -1 ? "?" : "&";
+    frame.setAttribute(
+      "data-tally-src",
+      embedUrl +
+        separator +
+        "transparentBackground=1&hideTitle=1&alignLeft=1&dynamicHeight=1"
+    );
     frame.style.display = "block";
     fallback.style.display = "none";
 

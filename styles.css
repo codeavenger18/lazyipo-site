@@ -171,8 +171,8 @@ h3 {
 
 .tally-shell {
   position: relative;
-  overflow: hidden;
-  min-height: 620px;
+  overflow: visible;
+  min-height: 760px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: #fff;
@@ -181,7 +181,7 @@ h3 {
 #tally-frame {
   display: none;
   width: 100%;
-  min-height: 680px;
+  min-height: 820px;
   border: 0;
 }
 
