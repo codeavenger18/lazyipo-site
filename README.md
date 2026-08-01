@@ -1,6 +1,6 @@
-# LazyIPO site
+# LazyMoney site
 
-Static landing page for LazyIPO. Deploy this folder to Cloudflare Pages.
+Static landing page for LazyMoney. Deploy this folder to Cloudflare Pages.
 
 ## Connect Tally
 
